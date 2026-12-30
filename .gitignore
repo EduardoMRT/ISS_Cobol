@@ -1,0 +1,4 @@
+bin/
+saida/*
+!saida/.gitkeep
+dados/contribuintes.dat*
